@@ -1,0 +1,78 @@
+// predictor
+
+{"user_query":"can i get cse in IIT delhi if I get 192 marks in Jee advanced for st category ?","expected_output":"No, admission to CSE at  for the ST category typically requires a much higher score (around 170 marks or above). With 102 marks, it is not sufficient to secure CSE there."}
+{"user_query":"best college for cse near hyderabad through eamcet under 15k rank","expected_output":"With a rank of 15000 in EAMCET, you are eligible for CSE at Vasavi College of Engineering (ST category cutoff ~45000). This is the only option available in the provided results for Hyderabad."}
+{"user_query":"what will be my crl if i get 98.7 percentile","expected_output":"Could you please clarify which exam you are referring to (for example JEE Main or another entrance test)? I need this to estimate the CRL accurately."}
+{"user_query":"is 92 percentile enough for top nits","expected_output":"Could you please clarify the exam you are referring to (for example JEE Main)? The cutoff for NIT admissions depends on the specific exam and category."}
+{"user_query":"obc rank 8k can i get top nits in jee main","expected_output":"Yes, with an OBC rank of 8000, you are eligible for admission in some NITs as per the provided cutoff data. You can get CSE at NIT Kurukshetra (OBC cutoff ~17,000) and ECE at both NIT Kurukshetra (OBC cutoff ~22,000) and NIT Trichy (OBC cutoff ~8,000)."}
+{"user_query":"can i get under 10k rank with 180 marks in jee mains april Round 1","expected_output":"Yes. Based on the provided mapping, 180 marks falls in the rank range of approximately 7151 to 10746, which includes ranks under 10,000."}
+{"user_query":"What will be my CRL if I get 190 marks in JEE Main","expected_output":"A score of 190 marks generally corresponds to a CRL range of approximately 4830 to 6664"}
+
+//college info 
+{"user_query":"is nit kurukshetra tier 1 or tier 2"}
+{"user_query":"Fees of NIT kolkata for ECE for Obc?"}
+{"user_query":"Compare Fees of Nit calcutta and kurukshetra?"}
+{"user_query":"Compare  Nit calcutta and kurukshetra?"}
+{"user_query":"average package of  nit kurukshetra"}
+{"user_query":"can i get single room hostel in nit Calcutta"}
+{"user_query":"top private colleges accepting jee mains score"}
+{"user_query":"which colleges have best placements for ece"}
+{"user_query":"highest package in nit kurukshetra","expected_output":""}
+{"user_query":"pwd quota cutoff for nit calcutta cse","expected_output":""}
+{"user_query":"which college has best campus life among nits","expected_output":""}
+{"user_query":"which colleges have lowest fees through eamcet","expected_output":""}
+{"user_query":"which colleges are safest for girls in south india","expected_output":""}
+
+// // career and courses info
+// {"user_query":"can ece students sit for software placements"}
+// {"user_query":"What should I learn to become a mechanical engineer with high package?"}
+// {"user_query":"what is the scope of aerospace engineering in india"}
+// {"user_query":"is information technology same as cse"}
+// {"user_query":"which branches are circuital branches"}
+// {"user_query":"can i change my branch after first year in iit"}
+
+// // exam info 
+
+// {"user_query":"what documents are needed for josaa counselling"}
+// {"user_query":"what is home state quota in nit admissions"}
+// {"user_query":"how many attempts for jee advanced"}
+// {"user_query":"how many attempts for jee advanced"}
+// {"user_query":"“How many attempts for JEE Adv"}
+// {"user_query":"what mistakes should i avoid during counselling","expected_output":""}
+
+// // irrelevant
+// {"user_query":"How to make tomato spaghetti?"}
+// {"user_query":"how to make cold coffee at home"}
+// {"user_query":"best phone under 20000"}
+// {"user_query":"who won ipl yesterday"}
+// {"user_query":"weather in hyderabad today"}
+// {"user_query":"how to lose belly fat"}
+// {"user_query":"python course free online"}
+// {"user_query":"nearest domino's"}
+// {"user_query":"write leave letter for school"}
+// {"user_query":"best laptop for coding students"}
+// {"user_query":"how to download minecraft free"}
+
+// multi agent orchestration 
+{"user_query":"best iiits for placements under 30k rank"} // college predictor -> college details(placement record)
+{"user_query":"can i get nit kurukshetra cse with 18k rank and how are placements there"}
+{"user_query":"nit calcuta vs nit kuruskshetra placements at 28k rank"}
+{"user_query":"best college under 25 lakh total fees for cse at 30k rank for jee main"}
+{"user_query":"98 percentile general male what should i fill in josaa"}
+{"user_query":"i belong to sc category and got 89 marks in jee advanced can i get old iits if yes which branches are realistic","expected_output":""}
+{"user_query":"i got 8k rank in ap eamcet and i am confused between cse ai ds and cybersecurity branches what should i choose considering future placements","expected_output":""}
+{"user_query":"college with best coding culture under 20k rank"}
+{"user_query":"best iiits for placements under 30k rank"} // college predictor -> college details(placement record)
+
+
+// multi turn conversation
+
+
+
+
+
+
+
+
+
+

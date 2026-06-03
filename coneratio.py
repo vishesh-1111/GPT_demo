@@ -9,6 +9,7 @@ from langgraph.checkpoint.memory import MemorySaver
 
 from mock_backend_funcs import predict_colleges_and_courses
 from college_details_mcp import get_college_details
+from exam_details_mcp import get_exam_details
 from prompts import PREDICTOR_SYSTEM_PROMPT
 
 
@@ -30,7 +31,7 @@ memory = MemorySaver()
 # -----------------------------
 agent = create_agent(
     llm,
-    tools=[predict_colleges_and_courses,get_college_details],
+    tools=[predict_colleges_and_courses,get_college_details,get_exam_details],
     system_prompt=PREDICTOR_SYSTEM_PROMPT,
     checkpointer=memory,   
 )

@@ -23,22 +23,57 @@
 {"user_query":"which colleges have lowest fees through eamcet","expected_output":""}
 {"user_query":"which colleges are safest for girls in south india","expected_output":""}
 
-// // career and courses info
-// {"user_query":"can ece students sit for software placements"}
-// {"user_query":"What should I learn to become a mechanical engineer with high package?"}
-// {"user_query":"what is the scope of aerospace engineering in india"}
-// {"user_query":"is information technology same as cse"}
-// {"user_query":"which branches are circuital branches"}
-// {"user_query":"can i change my branch after first year in iit"}
-
 // // exam info 
 
-// {"user_query":"what documents are needed for josaa counselling"}
-// {"user_query":"what is home state quota in nit admissions"}
-// {"user_query":"how many attempts for jee advanced"}
-// {"user_query":"how many attempts for jee advanced"}
-// {"user_query":"“How many attempts for JEE Adv"}
-// {"user_query":"what mistakes should i avoid during counselling","expected_output":""}
+
+{"user_query":"“How many attempts for JEE Adv"}
+{"user_query":"Fees for Jee advance for women?"}
+{"user_query":"what documents are needed for josaa counselling"}
+{"user_query":"what is home state quota in nit admissions"}
+{"user_query":"what mistakes should i avoid during counselling","expected_output":""}
+{"user_query":"Is the JEE Main 2026 exam pattern different from 2025?","expected_output":""}
+{"user_query":"Is the syllabus for JEE Main and Advanced the same?","expected_output":""}
+{"user_query":"What are common mistakes to avoid during JoSAA counselling?"}
+{"user_query":"can double droppers write jee advanced??"}
+{"user_query":"can a 2025 passout give jee advanced in 2027?"}
+{"user_query":"is there any age limit for jee advanced?"}
+{"user_query":"if i float my seat can i lose it?"}
+{"user_query":"What is the difference between 'Freeze', 'Float', and 'Slide' in JoSAA?"}
+{"user_query":"should i freeze IIT KGP metallurgy or float for better options?"}
+{"user_query":"can foreign nationals apply through jee advanced?"}
+{"user_query":"my board marksheet has a name mismatch, will josaa reject me?"}
+
+
+/// // career and courses/branch info
+
+{"user_query":"can ece students sit for software placements"}
+{"user_query":"What should I learn to become a mechanical engineer with high package?"}
+{"user_query":"what is the scope of aerospace engineering in india"}
+{"user_query":"is information technology same as cse"}
+{"user_query":"which branches are circuital branches"}
+{"user_query":"can i change my branch after first year in iit"}
+{"user_query":"Can I switch from Mechanical to CSE after first year if I maintain a 9+ CGPA"}
+{"user_query":"Is taking Civil now and trying for branch change later a bad strategy?"}
+{"user_query":"How realistic is branch change to ECE at a top NIT?"}
+{"user_query":"How much CGPA is usually needed to move from Chemical Engineering to CSE?"}
+{"user_query":"Which ECE electives are most useful for semiconductor jobs?"}
+{"user_query":"Which courses are most important for quant internships?"}
+{"user_query":"What's the difference between VLSI and embedded systems as a specialisation in ECE? Which one has better job scope right now?"}
+{"user_query":"Is it true that mechanical and civil have very strict attendance policies compared to CSE?"}
+{"user_query":"What courses will I have to study in first year if I take electrical engineering?"}
+{"user_query":"What's the actual branch change policy for a dual degree (BS+MS) at IIT?"}
+
+
+
+
+
+
+
+
+
+
+
+
 
 // // irrelevant
 // {"user_query":"How to make tomato spaghetti?"}

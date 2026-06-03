@@ -223,3 +223,4 @@ fake_college_details_data = [
     },
 
 ]
+
